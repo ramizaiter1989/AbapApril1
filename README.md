@@ -22,8 +22,8 @@ A small practice repository from April 2026, made while preparing for the SAP ce
 
 ## Status
 
-Learning exercise, kept small on purpose. In June 2026 I earned the SAP Certified Associate – Back-End Developer – ABAP Cloud certification.
+Learning exercise, kept small on purpose. In June 2026 I earned the SAP Certified – Backend Developer – ABAP Cloud (C_ABAPD) certification.
 
 ## Author
 
-**Rami Zeaiter**, Lead Full-Stack Developer & Tech Lead · SAP Certified Back-End Developer – ABAP Cloud · [rami-z-company.com](https://rami-z-company.com) · [LinkedIn](https://linkedin.com/in/rami-zeaiter)
+**Rami Zeaiter**, Lead Full-Stack Developer & Tech Lead · SAP Certified Backend Developer – ABAP Cloud · [rami-z-company.com](https://rami-z-company.com) · [LinkedIn](https://linkedin.com/in/rami-zeaiter)
